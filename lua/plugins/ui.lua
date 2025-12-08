@@ -1,27 +1,27 @@
 return {
+  -- disabled, giving too manny colorized lines
   -- Enhanced diff visualization (Cursor-like)
-  {
-    "lewis6991/gitsigns.nvim",
-    event = "VeryLazy",
-    opts = {
-      signcolumn = true,
-      numhl = true,
-      linehl = false,
-      word_diff = true,
-      current_line_blame = true,
-      current_line_blame_opts = {
-        delay = 100,
-      },
-      signs = {
-        add = { text = "▎" },
-        change = { text = "▎" },
-        delete = { text = "" },
-        topdelete = { text = "" },
-        changedelete = { text = "▎" },
-      },
-    },
-  },
-
+  -- {
+  --   "lewis6991/gitsigns.nvim",
+  --   event = "VeryLazy",
+  --   opts = {
+  --     signcolumn = true,
+  --     numhl = true,
+  --     linehl = false,
+  --     word_diff = true,
+  --     current_line_blame = true,
+  --     current_line_blame_opts = {
+  --       delay = 100,
+  --     },
+  --     signs = {
+  --       add = { text = "▎" },
+  --       change = { text = "▎" },
+  --       delete = { text = "" },
+  --       topdelete = { text = "" },
+  --       changedelete = { text = "▎" },
+  --     },
+  --   },
+  -- },
   -- Better visual feedback
   {
     "folke/noice.nvim",
@@ -63,5 +63,12 @@ return {
       })
     end,
   },
-}
 
+  -- Disable latex in render-markdown
+  {
+    "MeanderingProgrammer/render-markdown.nvim",
+    opts = {
+      latex = { enabled = false },
+    },
+  },
+}

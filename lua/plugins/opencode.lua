@@ -20,23 +20,7 @@ return {
       },
     },
 
-    -- Enhanced UI for better visual feedback
-    {
-      "folke/noice.nvim",
-      opts = {
-        lsp = {
-          progress = {
-            enabled = true,
-          },
-          hover = {
-            enabled = true,
-          },
-          signature = {
-            enabled = true,
-          },
-        },
-      },
-    },
+
   },
   config = function()
     ---@type opencode.Opts

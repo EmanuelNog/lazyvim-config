@@ -1,0 +1,1603 @@
+
+
+==============================================================================
+blink.cmp:                                                                1 ⚠️
+
+System ~
+- ✅ OK curl is installed
+- ✅ OK git is installed
+- ✅ OK Your system is supported by pre-built binaries (x86_64-unknown-linux-gnu)
+- ✅ OK blink_cmp_fuzzy lib is downloaded/built
+
+Sources ~
+- ⚠️ WARNING Some providers may show up as "disabled" but are enabled dynamically (e.g. cmdline)
+
+Default sources ~
+- lsp (blink.cmp.sources.lsp)
+- path (blink.cmp.sources.path)
+- snippets (blink.cmp.sources.snippets)
+- buffer (blink.cmp.sources.buffer)
+
+Cmdline sources ~
+- buffer (blink.cmp.sources.buffer)
+- cmdline (blink.cmp.sources.cmdline)
+
+Disabled sources ~
+- omni (blink.cmp.sources.complete_func)
+- lazydev (lazydev.integrations.blink)
+
+==============================================================================
+conform:                                                                  3 ⚠️
+
+conform.nvim report ~
+- Log file: /root/.local/state/nvim/conform.log
+- ✅ OK erb_format ready (eruby)
+- ✅ OK fish_indent ready (fish)
+- ⚠️ WARNING markdown-toc unavailable: Condition failed
+- ⚠️ WARNING markdownlint-cli2 unavailable: Condition failed
+- ⚠️ WARNING prettier unavailable: Command 'prettier' not found
+- ✅ OK rubocop ready (ruby)
+- ✅ OK shfmt ready (sh)
+- ✅ OK stylua ready (lua)
+
+==============================================================================
+dressing:                                                                   ✅
+
+dressing.nvim ~
+- ✅ OK vim.ui.input active
+- ✅ OK vim.ui.select active: builtin
+
+==============================================================================
+grug-far:                                                                 1 ⚠️
+
+Checking external dependencies ~
+- ✅ OK rg: found ripgrep 15.1.0
+- ⚠️ WARNING ast-grep: not found. Install [ast-grep](https://ast-grep.github.io) for extended capabilities
+
+==============================================================================
+lazy:                                                                     2 ⚠️
+
+lazy.nvim ~
+- {lazy.nvim} version `11.17.5`
+- ✅ OK {git} `version 2.52.0`
+- ✅ OK no existing packages found by other package managers
+- ✅ OK packer_compiled.lua not found
+
+luarocks ~
+- checking `luarocks` installation
+- ✅ OK no plugins require `luarocks`, so you can ignore any warnings below
+- ✅ OK {luarocks} `/usr/local/bin/luarocks 3.12.2`
+- ⚠️ WARNING `lua` version `5.1` needed, but found `Lua 5.4.8  Copyright (C) 1994-2025 Lua.org, PUC-Rio`
+- ⚠️ WARNING {lua5.1} or {lua} or {lua-5.1} version `5.1` not installed
+
+==============================================================================
+lazyvim:                                                                  2 ⚠️
+
+LazyVim ~
+- ✅ OK Using Neovim >= 0.11.2
+- ✅ OK `git` is installed
+- ✅ OK `rg` is installed
+- ✅ OK `fd` is installed
+- ⚠️ WARNING `lazygit` is not installed
+- ⚠️ WARNING `fzf` is not installed
+- ✅ OK `curl` is installed
+
+LazyVim nvim-treesitter ~
+- ✅ OK `C compiler` is installed
+- ✅ OK `curl` is installed
+- ✅ OK `tar` is installed
+- ✅ OK `tree-sitter (CLI)` is installed
+
+==============================================================================
+lspconfig:                                                                  ✅
+
+- Skipped. This healthcheck is redundant with `:checkhealth vim.lsp`.
+
+==============================================================================
+mason:                                                                    9 ⚠️
+
+mason.nvim ~
+- ✅ OK mason.nvim version v2.1.0
+- ✅ OK PATH: prepend
+- ✅ OK Providers: 
+    mason.providers.registry-api
+    mason.providers.client
+- ✅ OK neovim version >= 0.10.0
+
+mason.nvim [Registries] ~
+- ✅ OK Registry `github.com/mason-org/mason-registry version: 2025-11-26-dry-map` is installed.
+
+mason.nvim [Core utils] ~
+- ✅ OK unzip: `UnZip 6.00 of 20 April 2009, by Info-ZIP.  Maintained by C. Spieler.  Send`
+- ✅ OK wget: `GNU Wget 1.25.0, a non-interactive network retriever.`
+- ✅ OK curl: `curl 8.16.0 (x86_64-pc-linux-gnu) libcurl/8.16.0 OpenSSL/3.6.0 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.7 libpsl/0.21.5 libssh2/1.11.1 nghttp2/1.68.0 nghttp3/1.12.0`
+- ✅ OK gzip: `gzip 1.14-modified`
+- ✅ OK tar: `tar (GNU tar) 1.35`
+- ✅ OK bash: `GNU bash, version 5.3.3(1)-release (x86_64-pc-linux-gnu)`
+- ✅ OK sh: `Ok`
+
+mason.nvim [Languages] ~
+- ⚠️ WARNING Go: not available
+  - ADVICE:
+    - spawn: go failed with exit code - and signal -. Could not find executable "go" in PATH.
+
+- ⚠️ WARNING Composer: not available
+  - ADVICE:
+    - spawn: composer failed with exit code - and signal -. Could not find executable "composer" in PATH.
+
+- ⚠️ WARNING PHP: not available
+  - ADVICE:
+    - spawn: php failed with exit code - and signal -. Could not find executable "php" in PATH.
+
+- ✅ OK cargo: `cargo 1.91.1 (ea2d97820 2025-10-10) (Arch Linux rust 1:1.91.1-2)`
+- ✅ OK Ruby: `ruby 3.2.1 (2023-02-08 revision 31819e82c8) [x86_64-linux]`
+- ⚠️ WARNING javac: not available
+  - ADVICE:
+    - spawn: javac failed with exit code - and signal -. Could not find executable "javac" in PATH.
+
+- ⚠️ WARNING java: not available
+  - ADVICE:
+    - spawn: java failed with exit code - and signal -. Could not find executable "java" in PATH.
+
+- ⚠️ WARNING julia: not available
+  - ADVICE:
+    - spawn: julia failed with exit code - and signal -. Could not find executable "julia" in PATH.
+
+- ⚠️ WARNING python: not available
+  - ADVICE:
+    - spawn: python3 failed with exit code - and signal -. Could not find executable "python3" in PATH.
+
+- ⚠️ WARNING pip: not available
+  - ADVICE:
+    - spawn: python3 failed with exit code - and signal -. Could not find executable "python3" in PATH.
+
+- ⚠️ WARNING python venv: not available
+  - ADVICE:
+    - On Debian/Ubuntu systems, you need to install the python3-venv package using the following command:
+
+          apt-get install python3-venv
+- ✅ OK node: `v25.2.1`
+- ✅ OK luarocks: `/usr/local/bin/luarocks 3.12.2`
+- ✅ OK npm: `11.6.3`
+- ✅ OK RubyGem: `3.4.6`
+
+==============================================================================
+mason-lspconfig:                                                            ✅
+
+mason-lspconfig.nvim ~
+- ✅ OK Neovim v0.11
+- ✅ OK mason.nvim v2
+
+==============================================================================
+mkdp:                                                                       ✅
+
+- Platform: linux
+- Nvim Version: NVIM v0.11.5
+  Build type: RelWithDebInfo
+  LuaJIT 2.1.1763148144
+  Run "nvim -V1 -v" for more info
+- Pre build: /root/.local/share/nvim/lazy/markdown-preview.nvim/app/bin/markdown-preview-linux
+- Pre build version: 0.0.10
+- ✅ OK Using pre build
+
+==============================================================================
+noice:                                                                      ✅
+
+noice.nvim ~
+- ✅ OK *Neovim* >= 0.9.0
+- ✅ OK You're using a GUI that should work ok
+- ✅ OK *vim.go.lazyredraw* is not enabled
+- ✅ OK `snacks.nvim` is installed
+- ✅ OK {TreeSitter} `vim` parser is installed
+- ✅ OK {TreeSitter} `regex` parser is installed
+- ✅ OK {TreeSitter} `lua` parser is installed
+- ✅ OK {TreeSitter} `bash` parser is installed
+- ✅ OK {TreeSitter} `markdown` parser is installed
+- ✅ OK {TreeSitter} `markdown_inline` parser is installed
+- ✅ OK `vim.notify` is set to **Noice**
+- ✅ OK `vim.lsp.buf.hover` is set to **Noice**
+- ✅ OK `vim.lsp.buf.signature_help` is set to **Noice**
+- ✅ OK `vim.lsp.util.convert_input_to_markdown_lines` is set to **Noice**
+- ✅ OK `vim.lsp.util.stylize_markdown` is set to **Noice**
+
+==============================================================================
+nvim-treesitter:                                                            ✅
+
+Requirements ~
+- ✅ OK Neovim was compiled with tree-sitter runtime ABI version 15 (required >=13).
+- ✅ OK tree-sitter-cli 0.25.10 (/root/.local/share/nvim/mason/bin/tree-sitter)
+- ✅ OK tar 1.35.0 (/bin/tar)
+- ✅ OK curl 8.16.0 (/bin/curl)
+  curl 8.16.0 (x86_64-pc-linux-gnu) libcurl/8.16.0 OpenSSL/3.6.0 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.7 libpsl/0.21.5 libssh2/1.11.1 nghttp2/1.68.0 nghttp3/1.12.0
+  Release-Date: 2025-09-10
+  Protocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns mqtt pop3 pop3s rtsp scp sftp smb smbs smtp smtps telnet tftp ws wss
+  Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTP3 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+OS Info ~
+- version: #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025
+- release: 6.6.87.2-microsoft-standard-WSL2
+- machine: x86_64
+- sysname: Linux
+
+Install directory for parsers and queries ~
+- /root/.local/share/nvim/site/
+- ✅ OK is writable.
+- ✅ OK is in runtimepath.
+
+Installed languages     H L F I J ~
+- bash                  ✓ ✓ ✓ . ✓
+- c                     ✓ ✓ ✓ ✓ ✓
+- diff                  ✓ . ✓ . ✓
+- dtd                   ✓ ✓ ✓ . ✓
+- ecma
+- html                  ✓ ✓ ✓ ✓ ✓
+- html_tags
+- javascript            ✓ ✓ ✓ ✓ ✓
+- jsdoc                 ✓ . . . .
+- json                  ✓ ✓ ✓ ✓ .
+- json5                 ✓ . . . ✓
+- jsx
+- lua                   ✓ ✓ ✓ ✓ ✓
+- luadoc                ✓ . . . .
+- luap                  ✓ . . . .
+- markdown              ✓ . ✓ ✓ ✓
+- markdown_inline       ✓ . . . ✓
+- printf                ✓ . . . .
+- python                ✓ ✓ ✓ ✓ ✓
+- query                 ✓ ✓ ✓ ✓ ✓
+- regex                 ✓ . . . .
+- ruby                  ✓ ✓ ✓ ✓ ✓
+- toml                  ✓ ✓ ✓ ✓ ✓
+- tsx                   ✓ ✓ ✓ ✓ ✓
+- typescript            ✓ ✓ ✓ ✓ ✓
+- vim                   ✓ ✓ ✓ . ✓
+- vimdoc                ✓ . . . ✓
+- xml                   ✓ ✓ ✓ ✓ ✓
+- yaml                  ✓ ✓ ✓ ✓ ✓
+
+  Legend: H[ighlights], L[ocals], F[olds], I[ndents], In[J]ections ~
+
+==============================================================================
+opencode:                                                                 2 ⚠️
+
+opencode.nvim ~
+- ✅ OK `nvim` version: `0.11.5+v0.11.5`.
+- ✅ OK `opencode.nvim` git commit hash: `81ac51f93676e24cbe164dfb2c89733c87aa4ded`.
+- ✅ OK `vim.g.opencode_opts`: {
+    auto_load = true,
+    auto_save = true,
+    events = {
+      reload = true,
+      save = true
+    },
+    highlight_changes = true,
+    inline_diffs = true,
+    ui = {
+      float = {
+        border = "rounded",
+        title = " opencode "
+      }
+    }
+  }
+
+opencode.nvim [binaries] ~
+- ✅ OK `opencode` available with version `1.0.115`.
+- ✅ OK `curl` available.
+- ✅ OK `lsof` available: it will be used to auto-find `opencode` if `vim.g.opencode_opts.port` is not set.
+
+opencode.nvim [snacks] ~
+- ✅ OK `snacks.input` is enabled: `ask()` will be enhanced.
+- ✅ OK `blink.cmp` is available: `opts.ask.blink_cmp_sources` will be registered in `ask()`.
+- ✅ OK `snacks.picker` is enabled: `select()` will be enhanced.
+
+opencode.nvim [providers] ~
+- ✅ OK Configured `opencode` provider: `snacks`.
+- ✅ OK The `snacks` provider is available.
+- ⚠️ WARNING The `kitty` provider is not available — KITTY_LISTEN_ON environment variable is not set.
+  - ADVICE:
+    - Enable remote control in `kitty`.
+- ⚠️ WARNING The `tmux` provider is not available — `tmux` executable not found in `$PATH`.
+  - ADVICE:
+    - Install `tmux` and ensure it's in your `$PATH`.
+
+==============================================================================
+render-markdown:                                                          3 ⚠️
+
+render-markdown.nvim [versions] ~
+- ✅ OK neovim >= 0.11
+- ✅ OK tree-sitter ABI: 15
+- ✅ OK plugin: 8.10.3
+
+render-markdown.nvim [configuration] ~
+- ✅ OK valid
+
+render-markdown.nvim [tree-sitter markdown] ~
+- ✅ OK parser: installed
+- ✅ OK ABI: 15
+- ✅ OK highlights: ~/.local/share/nvim/site/queries/markdown/highlights.scm
+- ✅ OK highlighter: enabled
+
+render-markdown.nvim [tree-sitter markdown_inline] ~
+- ✅ OK parser: installed
+- ✅ OK ABI: 15
+- ✅ OK highlights: ~/.local/share/nvim/site/queries/markdown_inline/highlights.scm
+
+render-markdown.nvim [tree-sitter html] ~
+- ✅ OK parser: installed
+- ✅ OK ABI: 14
+
+render-markdown.nvim [tree-sitter latex] ~
+- ⚠️ WARNING parser: not installed
+  - ADVICE:
+    - disable latex support to avoid this warning
+    - require('render-markdown').setup({ latex = { enabled = false } })
+- ⚠️ WARNING ABI: unknown
+  - ADVICE:
+    - disable latex support to avoid this warning
+    - require('render-markdown').setup({ latex = { enabled = false } })
+
+render-markdown.nvim [tree-sitter yaml] ~
+- ✅ OK parser: installed
+- ✅ OK ABI: 14
+
+render-markdown.nvim [icons] ~
+- ✅ OK using: mini.icons
+
+render-markdown.nvim [latex] ~
+- ⚠️ WARNING none installed: { "utftex", "latex2text" }
+  - ADVICE:
+    - disable latex support to avoid this warning
+    - require('render-markdown').setup({ latex = { enabled = false } })
+
+render-markdown.nvim [conflicts] ~
+- ✅ OK headlines: not installed
+- ✅ OK markview: not installed
+- ✅ OK obsidian: not installed
+
+==============================================================================
+snacks:                                                             7 ⚠️  8 ❌
+
+Snacks ~
+- ✅ OK setup called
+
+Snacks.bigfile ~
+- ✅ OK setup {enabled}
+
+Snacks.dashboard ~
+- ✅ OK setup {enabled}
+- ✅ OK setup ran
+- ✅ OK dashboard opened
+
+Snacks.explorer ~
+- ✅ OK setup {enabled}
+- ✅ OK 'gio' `2.86.1`
+- ✅ OK System trash command found
+
+Snacks.image ~
+- ⚠️ WARNING setup {disabled}
+- ❌ ERROR None of the tools found: 'kitty', 'wezterm', 'ghostty'
+- ❌ ERROR None of the tools found: 'magick', 'convert'
+- ❌ ERROR `magick` is required to convert images. Only PNG files will be displayed.
+- ✅ OK Terminal Dimensions:
+  - {size}: `0` x `0` pixels
+  - {scale}: `1.00`
+  - {cell}: `0` x `0` pixels
+- ✅ OK Available Treesitter languages:
+    `html`, `javascript`, `markdown_inline`, `markdown`, `tsx`
+- ⚠️ WARNING Missing Treesitter languages:
+    `css`, `latex`, `norg`, `scss`, `svelte`, `typst`, `vue`
+- ⚠️ WARNING Image rendering in docs with missing treesitter parsers won't work
+- ❌ ERROR Tool not found: 'gs'
+- ⚠️ WARNING `gs` is required to render PDF files
+- ❌ ERROR None of the tools found: 'tectonic', 'pdflatex'
+- ⚠️ WARNING `tectonic` or `pdflatex` is required to render LaTeX math expressions
+- ❌ ERROR Tool not found: 'mmdc'
+- ⚠️ WARNING `mmdc` is required to render Mermaid diagrams
+- ❌ ERROR your terminal does not support the kitty graphics protocol
+- supported terminals: `kitty`, `wezterm`, `ghostty`
+
+Snacks.input ~
+- ✅ OK setup {enabled}
+- ✅ OK `vim.ui.input` is set to `Snacks.input`
+
+Snacks.lazygit ~
+- ❌ ERROR {lazygit} not installed
+
+Snacks.notifier ~
+- ✅ OK setup {enabled}
+- ✅ OK is ready
+
+Snacks.picker ~
+- ✅ OK setup {enabled}
+- ✅ OK `vim.ui.select` is set to `Snacks.picker.select`
+- ✅ OK Available Treesitter languages:
+    `regex`
+- ✅ OK 'git' `git version 2.52.0`
+- ✅ OK 'rg' `ripgrep 15.1.0`
+- ✅ OK `Snacks.picker.grep()` is available
+- ✅ OK 'fd' `fd 10.3.0`
+- ✅ OK `Snacks.picker.files()` is available
+- ✅ OK `Snacks.picker.explorer()` is available
+- ✅ OK `SQLite3` is available
+
+Snacks.quickfile ~
+- ✅ OK setup {enabled}
+
+Snacks.scope ~
+- ✅ OK setup {enabled}
+
+Snacks.scroll ~
+- ✅ OK setup {enabled}
+
+Snacks.statuscolumn ~
+- ⚠️ WARNING setup {disabled}
+
+Snacks.terminal ~
+- ✅ OK shell configured
+  - `vim.o.shell`: /usr/bin/fish
+  - `parsed`: { "/usr/bin/fish" }
+
+Snacks.toggle ~
+- ✅ OK {which-key} is installed
+
+Snacks.words ~
+- ✅ OK setup {enabled}
+
+==============================================================================
+vim.deprecated:                                                             ✅
+
+- ✅ OK No deprecated functions detected
+
+==============================================================================
+vim.health:                                                               1 ❌
+
+Configuration ~
+- ❌ ERROR Locale does not support UTF-8. Unicode characters may not display correctly.
+  $LANG=en_US.UTF-8 $LC_ALL= $LC_CTYPE=
+  - ADVICE:
+    - If using tmux, try the -u option.
+    - Ensure that your terminal/shell/tmux/etc inherits the environment, or set $LANG explicitly.
+    - Configure your system locale.
+
+Runtime ~
+- ✅ OK $VIMRUNTIME: /usr/share/nvim/runtime
+
+Performance ~
+- ✅ OK Build type: RelWithDebInfo
+
+Remote Plugins ~
+- ✅ OK Up to date
+
+terminal ~
+- key_backspace (kbs) terminfo entry: `key_backspace=\177`
+- key_dc (kdch1) terminfo entry: `key_dc=\E[3~`
+
+External Tools ~
+- ✅ OK ripgrep 15.1.0 (/bin/rg)
+
+==============================================================================
+vim.lsp:                                                                    ✅
+
+- LSP log level : WARN
+- Log path: /root/.local/state/nvim/lsp.log
+- Log size: 316 KB
+
+vim.lsp: Active Clients ~
+- lua_ls (id: 1)
+  - Version: 3.15.0
+  - Root directory: ~/.config/nvim
+  - Command: { "lua-language-server" }
+  - Settings: {
+      Lua = {
+        codeLens = {
+          enable = true
+        },
+        completion = {
+          callSnippet = "Replace"
+        },
+        doc = {
+          privateName = { "^_" }
+        },
+        hint = {
+          arrayIndex = "Disable",
+          enable = true,
+          paramName = "Disable",
+          paramType = true,
+          semicolon = "Disable",
+          setType = false
+        },
+        workspace = {
+          checkThirdParty = false
+        }
+      }
+    }
+  - Attached buffers: 31
+
+vim.lsp: Enabled Configurations ~
+- jsonls:
+  - before_init: <function @/root/.local/share/nvim/lazy/LazyVim/lua/lazyvim/plugins/extras/lang/json.lua:30>
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "vscode-json-language-server", "--stdio" }
+  - filetypes: json, jsonc
+  - init_options: {
+      provideFormatter = true
+    }
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - root_markers: { ".git" }
+  - settings: {
+      json = {
+        format = {
+          enable = true
+        },
+        validate = {
+          enable = true
+        }
+      }
+    }
+
+- lua_ls:
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "lua-language-server" }
+  - filetypes: lua
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - root_dir: <function @/root/.local/share/nvim/lazy/lazydev.nvim/lua/lazydev/integrations/lspconfig.lua:10>
+  - root_markers: { ".emmyrc.json", ".luarc.json", ".luarc.jsonc", ".luacheckrc", ".stylua.toml", "stylua.toml", "selene.toml", "selene.yml", ".git" }
+  - settings: {
+      Lua = {
+        codeLens = {
+          enable = true
+        },
+        completion = {
+          callSnippet = "Replace"
+        },
+        doc = {
+          privateName = { "^_" }
+        },
+        hint = {
+          arrayIndex = "Disable",
+          enable = true,
+          paramName = "Disable",
+          paramType = true,
+          semicolon = "Disable",
+          setType = false
+        },
+        workspace = {
+          checkThirdParty = false
+        }
+      }
+    }
+
+- marksman:
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "marksman", "server" }
+  - filetypes: markdown, markdown.mdx
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - root_markers: { ".marksman.toml", ".git" }
+
+- rubocop:
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "rubocop", "--lsp" }
+  - enabled: true
+  - filetypes: ruby
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - root_markers: { "Gemfile", ".git" }
+
+- ruby_lsp:
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "ruby-lsp" }
+  - enabled: true
+  - filetypes: ruby, eruby
+  - init_options: {
+      formatter = "auto"
+    }
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - reuse_client: <function @/root/.local/share/nvim/lazy/nvim-lspconfig/lsp/ruby_lsp.lua:23>
+  - root_markers: { "Gemfile", ".git" }
+
+- taplo:
+  - capabilities: {
+      textDocument = {
+        completion = {
+          completionItem = {
+            commitCharactersSupport = false,
+            deprecatedSupport = true,
+            documentationFormat = { "markdown", "plaintext" },
+            insertReplaceSupport = true,
+            insertTextModeSupport = {
+              valueSet = { 1 }
+            },
+            labelDetailsSupport = true,
+            preselectSupport = false,
+            resolveSupport = {
+              properties = { "documentation", "detail", "additionalTextEdits", "command", "data" }
+            },
+            snippetSupport = true,
+            tagSupport = {
+              valueSet = { 1 }
+            }
+          },
+          completionList = {
+            itemDefaults = { "commitCharacters", "editRange", "insertTextFormat", "insertTextMode", "data" }
+          },
+          contextSupport = true,
+          insertTextMode = 1
+        }
+      },
+      workspace = {
+        fileOperations = {
+          didRename = true,
+          willRename = true
+        }
+      }
+    }
+  - cmd: { "taplo", "lsp", "stdio" }
+  - filetypes: toml
+  - keys: { { "<leader>cl", <function 1>,
+        desc = "Lsp Info",
+        mode = "n"
+      }, { "gd", <function 2>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 3>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 4>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 5>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "gD", <function 6>,
+        desc = "Goto Declaration",
+        mode = "n"
+      }, { "K", <function 7>,
+        desc = "Hover",
+        mode = "n"
+      }, { "gK", <function 8>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "n"
+      }, { "<c-k>", <function 9>,
+        desc = "Signature Help",
+        has = "signatureHelp",
+        mode = "i"
+      }, { "<leader>ca", <function 10>,
+        desc = "Code Action",
+        has = "codeAction",
+        mode = { "n", "x" }
+      }, { "<leader>cc", <function 11>,
+        desc = "Run Codelens",
+        has = "codeLens",
+        mode = { "n", "x" }
+      }, { "<leader>cC", <function 12>,
+        desc = "Refresh & Display Codelens",
+        has = "codeLens",
+        mode = { "n" }
+      }, { "<leader>cR", <function 13>,
+        desc = "Rename File",
+        has = { "workspace/didRenameFiles", "workspace/willRenameFiles" },
+        mode = { "n" }
+      }, { "<leader>cr", <function 14>,
+        desc = "Rename",
+        has = "rename",
+        mode = "n"
+      }, { "<leader>cA", <function 15>,
+        desc = "Source Action",
+        has = "codeAction",
+        mode = "n"
+      }, { "]]", <function 16>,
+        desc = "Next Reference",
+        enabled = <function 17>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "[[", <function 18>,
+        desc = "Prev Reference",
+        enabled = <function 19>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-n>", <function 20>,
+        desc = "Next Reference",
+        enabled = <function 21>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "<a-p>", <function 22>,
+        desc = "Prev Reference",
+        enabled = <function 23>,
+        has = "documentHighlight",
+        mode = "n"
+      }, { "gd", <function 24>,
+        desc = "Goto Definition",
+        has = "definition",
+        mode = "n"
+      }, { "gr", <function 25>,
+        desc = "References",
+        mode = "n",
+        nowait = true
+      }, { "gI", <function 26>,
+        desc = "Goto Implementation",
+        mode = "n"
+      }, { "gy", <function 27>,
+        desc = "Goto T[y]pe Definition",
+        mode = "n"
+      }, { "<leader>ss", <function 28>,
+        desc = "LSP Symbols",
+        has = "documentSymbol",
+        mode = "n"
+      }, { "<leader>sS", <function 29>,
+        desc = "LSP Workspace Symbols",
+        has = "workspace/symbols",
+        mode = "n"
+      }, { "gai", <function 30>,
+        desc = "C[a]lls Incoming",
+        has = "callHierarchy/incomingCalls",
+        mode = "n"
+      }, { "gao", <function 31>,
+        desc = "C[a]lls Outgoing",
+        has = "callHierarchy/outgoingCalls",
+        mode = "n"
+      } }
+  - root_markers: { ".taplo.toml", "taplo.toml", ".git" }
+
+
+vim.lsp: File Watcher ~
+- file watching "(workspace/didChangeWatchedFiles)" disabled on all clients
+
+vim.lsp: Position Encodings ~
+- No buffers contain mixed position encodings
+
+==============================================================================
+vim.provider:                                                             6 ⚠️
+
+Clipboard (optional) ~
+- ⚠️ WARNING No clipboard tool found. Clipboard registers (`"+` and `"*`) will not work.
+  - ADVICE:
+    - :help |clipboard|
+
+Node.js provider (optional) ~
+- Disabled (loaded_node_provider=0).
+
+Perl provider (optional) ~
+- ⚠️ WARNING "Neovim::Ext" cpan module is not installed
+  - ADVICE:
+    - See :help |provider-perl| for more information.
+    - You can disable this provider (and warning) by adding `let g:loaded_perl_provider = 0` to your init.vim
+- ⚠️ WARNING No usable perl executable found
+
+Python 3 provider (optional) ~
+- ⚠️ WARNING No Python executable found that can `import neovim`. Using the first available executable for diagnostics.
+- ⚠️ WARNING Could not load Python :
+  python3 not found in search path or not executable.
+  python3.13 not found in search path or not executable.
+  python3.12 not found in search path or not executable.
+  python3.11 not found in search path or not executable.
+  python3.10 not found in search path or not executable.
+  python3.9 not found in search path or not executable.
+  python not found in search path or not executable.
+  - ADVICE:
+    - See :help |provider-python| for more information.
+    - You can disable this provider (and warning) by adding `let g:loaded_python3_provider = 0` to your init.vim
+- Executable: Not found
+
+Python virtualenv ~
+- ✅ OK no $VIRTUAL_ENV
+
+Ruby provider (optional) ~
+- Ruby: ruby 3.2.1 (2023-02-08 revision 31819e82c8) [x86_64-linux]
+- ⚠️ WARNING `neovim-ruby-host` not found.
+  - ADVICE:
+    - Run `gem install neovim` to ensure the neovim RubyGem is installed.
+    - Run `gem environment` to ensure the gem bin directory is in $PATH.
+    - If you are using rvm/rbenv/chruby, try "rehashing".
+    - See :help |g:ruby_host_prog| for non-standard gem installations.
+    - You can disable this provider (and warning) by adding `let g:loaded_ruby_provider = 0` to your init.vim
+
+==============================================================================
+vim.treesitter:                                                             ✅
+
+Treesitter features ~
+- Treesitter ABI support: min 13, max 15
+- WASM parser support: false
+
+Treesitter parsers ~
+- ✅ OK Parser: bash                      ABI: 15, path: /root/.local/share/nvim/site/parser/bash.so
+- ✅ OK Parser: c                         ABI: 15, path: /root/.local/share/nvim/site/parser/c.so
+- ✅ OK Parser: c                    (not loaded), path: /usr/share/nvim/runtime/parser/c.so
+- ✅ OK Parser: diff                      ABI: 15, path: /root/.local/share/nvim/site/parser/diff.so
+- ✅ OK Parser: dtd                       ABI: 14, path: /root/.local/share/nvim/site/parser/dtd.so
+- ✅ OK Parser: html                      ABI: 14, path: /root/.local/share/nvim/site/parser/html.so
+- ✅ OK Parser: javascript                ABI: 15, path: /root/.local/share/nvim/site/parser/javascript.so
+- ✅ OK Parser: jsdoc                     ABI: 15, path: /root/.local/share/nvim/site/parser/jsdoc.so
+- ✅ OK Parser: json                      ABI: 14, path: /root/.local/share/nvim/site/parser/json.so
+- ✅ OK Parser: json5                     ABI: 15, path: /root/.local/share/nvim/site/parser/json5.so
+- ✅ OK Parser: lua                       ABI: 15, path: /root/.local/share/nvim/site/parser/lua.so
+- ✅ OK Parser: lua                  (not loaded), path: /usr/share/nvim/runtime/parser/lua.so
+- ✅ OK Parser: luadoc                    ABI: 14, path: /root/.local/share/nvim/site/parser/luadoc.so
+- ✅ OK Parser: luap                      ABI: 14, path: /root/.local/share/nvim/site/parser/luap.so
+- ✅ OK Parser: markdown                  ABI: 15, path: /root/.local/share/nvim/site/parser/markdown.so
+- ✅ OK Parser: markdown             (not loaded), path: /usr/share/nvim/runtime/parser/markdown.so
+- ✅ OK Parser: markdown_inline           ABI: 15, path: /root/.local/share/nvim/site/parser/markdown_inline.so
+- ✅ OK Parser: markdown_inline      (not loaded), path: /usr/share/nvim/runtime/parser/markdown_inline.so
+- ✅ OK Parser: printf                    ABI: 14, path: /root/.local/share/nvim/site/parser/printf.so
+- ✅ OK Parser: python                    ABI: 15, path: /root/.local/share/nvim/site/parser/python.so
+- ✅ OK Parser: query                     ABI: 15, path: /root/.local/share/nvim/site/parser/query.so
+- ✅ OK Parser: query                (not loaded), path: /usr/share/nvim/runtime/parser/query.so
+- ✅ OK Parser: regex                     ABI: 15, path: /root/.local/share/nvim/site/parser/regex.so
+- ✅ OK Parser: ruby                      ABI: 14, path: /root/.local/share/nvim/site/parser/ruby.so
+- ✅ OK Parser: toml                      ABI: 14, path: /root/.local/share/nvim/site/parser/toml.so
+- ✅ OK Parser: tsx                       ABI: 14, path: /root/.local/share/nvim/site/parser/tsx.so
+- ✅ OK Parser: typescript                ABI: 14, path: /root/.local/share/nvim/site/parser/typescript.so
+- ✅ OK Parser: vim                       ABI: 15, path: /root/.local/share/nvim/site/parser/vim.so
+- ✅ OK Parser: vim                  (not loaded), path: /usr/share/nvim/runtime/parser/vim.so
+- ✅ OK Parser: vimdoc                    ABI: 15, path: /root/.local/share/nvim/site/parser/vimdoc.so
+- ✅ OK Parser: vimdoc               (not loaded), path: /usr/share/nvim/runtime/parser/vimdoc.so
+- ✅ OK Parser: xml                       ABI: 14, path: /root/.local/share/nvim/site/parser/xml.so
+- ✅ OK Parser: yaml                      ABI: 14, path: /root/.local/share/nvim/site/parser/yaml.so
+
+==============================================================================
+which-key:                                                                7 ⚠️
+
+- ✅ OK Most of these checks are for informational purposes only.
+  WARNINGS should be treated as a warning, and don't necessarily indicate a problem with your config.
+  Please |DON'T| report these warnings as an issue.
+
+Checking your config ~
+- ✅ OK |mini.icons| is installed
+- ✅ OK |nvim-web-devicons| is installed
+
+Checking for issues with your mappings ~
+- ✅ OK No issues reported
+
+checking for overlapping keymaps ~
+- ⚠️ WARNING In mode `n`, <g> overlaps with <gO>, <gx>, <gc>, <gco>, <gcO>, <gcc>, <gP>, <grr>, <gri>, <gra>, <grn>, <grt>, <g%>, <g[>, <g]>, <gp>:
+  - <g>: goto
+  - <gO>: vim.lsp.buf.document_symbol()
+  - <gx>: Open with system app
+  - <gc>: Toggle comment
+  - <gco>: Add Comment Below
+  - <gcO>: Add Comment Above
+  - <gcc>: Toggle comment line
+  - <gP>: Put Text Before Selection
+  - <grr>: vim.lsp.buf.references()
+  - <gri>: vim.lsp.buf.implementation()
+  - <gra>: vim.lsp.buf.code_action()
+  - <grn>: vim.lsp.buf.rename()
+  - <grt>: vim.lsp.buf.type_definition()
+  - <g%>: Cycle backwards through results
+  - <g[>: Move to left "around"
+  - <g]>: Move to right "around"
+  - <gp>: Put Text After Selection
+- ⚠️ WARNING In mode `x`, <a> overlaps with <a%>, <ai>, <an>, <al>:
+  - <a>: around
+  - <ai>: indent
+  - <an>: next
+  - <al>: last
+- ⚠️ WARNING In mode `x`, <i> overlaps with <ii>, <in>, <il>:
+  - <i>: inside
+  - <ii>: indent
+  - <in>: next
+  - <il>: last
+- ⚠️ WARNING In mode `o`, <i> overlaps with <ii>, <in>, <il>:
+  - <i>: inside
+  - <ii>: indent
+  - <in>: next
+  - <il>: last
+- ⚠️ WARNING In mode `o`, <a> overlaps with <ai>, <an>, <al>:
+  - <a>: around
+  - <ai>: indent
+  - <an>: next
+  - <al>: last
+- ⚠️ WARNING In mode `n`, <gc> overlaps with <gco>, <gcO>, <gcc>:
+  - <gc>: Toggle comment
+  - <gco>: Add Comment Below
+  - <gcO>: Add Comment Above
+  - <gcc>: Toggle comment line
+- ⚠️ WARNING In mode `n`, <gr> overlaps with <grr>, <gri>, <gra>, <grn>, <grt>:
+  - <gr>: References
+  - <grr>: vim.lsp.buf.references()
+  - <gri>: vim.lsp.buf.implementation()
+  - <gra>: vim.lsp.buf.code_action()
+  - <grn>: vim.lsp.buf.rename()
+  - <grt>: vim.lsp.buf.type_definition()
+- ✅ OK Overlapping keymaps are only reported for informational purposes.
+  This doesn't necessarily mean there is a problem with your config.
+
+Checking for duplicate mappings ~
+- ✅ OK No duplicate mappings found
+
